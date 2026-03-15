@@ -24,7 +24,7 @@ export function Navbar() {
           <div className="w-8 h-8 bg-primary text-white rounded-lg flex items-center justify-center">
             <Compass className="w-5 h-5" />
           </div>
-          <span className="font-semibold text-xl tracking-tight">FindYourPath AI</span>
+          <span className="font-semibold text-xl tracking-tight">Edmision</span>
         </div>
         
         <nav className="hidden md:flex items-center gap-8">
