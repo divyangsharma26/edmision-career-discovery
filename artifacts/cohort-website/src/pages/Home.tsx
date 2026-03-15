@@ -221,7 +221,7 @@ export default function Home() {
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-foreground/50 shrink-0 mt-0.5" />
-                  <span className="text-foreground leading-relaxed">Report with recommendation for top three career options</span>
+                  <span className="text-foreground leading-relaxed">Output Report with recommendation for top three career options</span>
                 </li>
               </ul>
               <div className="mt-8 pt-6 border-t border-border">
