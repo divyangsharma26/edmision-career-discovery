@@ -164,9 +164,7 @@ export default function Home() {
               <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Impact</div>
               <h3 className="text-xl font-bold mb-4">The True Cost of Misalignment</h3>
               <p className="text-muted-foreground leading-relaxed">When students choose the wrong path, the damage goes far beyond a single wasted year. Dropout rates climb. Mental health deteriorates. Families absorb enormous financial strain. And society loses the talent it can least afford to waste.</p>
-              <p className="text-muted-foreground leading-relaxed mt-4">
-                The cost of dropouts, both financial and emotional, underscores the urgent need for a more effective approach to career counselling.
-              </p>
+              <p className="text-muted-foreground leading-relaxed mt-4">The true cost isn't just financial — it's human. Potential unfulfilled. Confidence broken. Careers that never got the chance to begin. This isn't a personal failure — it's a systemic one. And it demands a smarter solution.</p>
             </motion.div>
 
             <motion.div
