@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For premium, smooth scroll reveal animations and micro-interactions"
+  "lucide-react": "For crisp, beautiful SVG icons throughout the landing page"
+
+images:
+  - path: "artifacts/cohort-website/public/images/hero-bg.png"
+    description: "Abstract minimal white and light grey gradient mesh, soft clean architectural lighting, premium subtle texture, extremely clean"
+    aspect_ratio: "16:9"
+  - path: "artifacts/cohort-website/public/images/instructor.png"
+    description: "Professional headshot of a friendly confident career coach, minimal light grey background, high quality portrait photography, wearing a clean charcoal sweater"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a frontend-only static landing page
+  - All CTA buttons link externally to a Google Form
+  - No backend API integration is required
