@@ -152,7 +152,7 @@ export default function Home() {
               className="p-8 rounded-2xl bg-white border border-border"
             >
               <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Problem</div>
-              <h3 className="text-xl font-bold mb-4">A Crisis Hidden in Plain Sight</h3>
+              <h3 className="text-xl font-bold mb-4">The Wrong Path</h3>
               <p className="text-muted-foreground leading-relaxed">
                 Mental health issues, particularly stress related to work and academics, are on the rise among students across the world. This stress is exacerbated when students pursue degrees and careers they do not truly enjoy, leading to increased suicide rates and significant costs associated with dropping out of college or university.
               </p>
