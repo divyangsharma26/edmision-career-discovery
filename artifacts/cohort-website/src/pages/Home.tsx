@@ -143,56 +143,57 @@ export default function Home() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              {
-                icon: Map,
-                title: "AI Career Mapping",
-                desc: "Use AI tools to map your strengths, values and ideal career paths.",
-              },
-              {
-                icon: FileText,
-                title: "Resume Reinvention",
-                desc: "Craft AI-optimised profiles that get noticed by recruiters.",
-              },
-              {
-                icon: Network,
-                title: "Network Intelligence",
-                desc: "Use AI to find and connect with the right people strategically.",
-              },
-              {
-                icon: LineChart,
-                title: "Job Market Analysis",
-                desc: "Leverage AI to research and evaluate market opportunities.",
-              },
-              {
-                icon: Mic,
-                title: "Interview Mastery",
-                desc: "Practice and refine your story with AI-powered mock sessions.",
-              },
-              {
-                icon: Briefcase,
-                title: "Offer Negotiation",
-                desc: "Use data and AI insights to negotiate your best package.",
-              },
-            ].map((item, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1, duration: 0.5 }}
-                className="p-8 rounded-2xl bg-white border border-border hover:shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:border-foreground/10 hover:-translate-y-1 transition-all duration-300"
-              >
-                <div className="w-12 h-12 rounded-xl bg-muted flex items-center justify-center mb-6">
-                  <item.icon className="w-6 h-6 text-foreground" />
-                </div>
-                <h3 className="text-xl font-bold mb-3">{item.title}</h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  {item.desc}
-                </p>
-              </motion.div>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0, duration: 0.5 }}
+              className="p-8 rounded-2xl bg-white border border-border"
+            >
+              <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Problem</div>
+              <h3 className="text-xl font-bold mb-4">A Crisis Hidden in Plain Sight</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Mental health issues, particularly stress related to work and academics, are on the rise among students across the world. This stress is exacerbated when students pursue degrees and careers they do not truly enjoy, leading to increased suicide rates and significant costs associated with dropping out of college or university.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mt-4">
+                The traditional model of education and career counselling is being challenged as it fails to adequately support students in making informed choices about their futures. On average, 54% of students who considered leaving college cited emotional stress as the primary reason in the US, 52% of UK students feel extremely stressed by their degree studies, and 65% of Indian students wish they had chosen a different degree or course. This highlights a substantial gap in effective career counselling.
+              </p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1, duration: 0.5 }}
+              className="p-8 rounded-2xl bg-white border border-border"
+            >
+              <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Impact</div>
+              <h3 className="text-xl font-bold mb-4">The True Cost of Misalignment</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Valuable resources, particularly human capital, are wasted when students do not make informed decisions regarding their education and career paths. This misalignment not only affects students' mental health and academic performance but also has broader implications for society and the economy.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mt-4">
+                The cost of dropouts, both financial and emotional, underscores the urgent need for a more effective approach to career counselling.
+              </p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2, duration: 0.5 }}
+              className="p-8 rounded-2xl bg-foreground text-background border border-border"
+            >
+              <div className="text-xs font-bold uppercase tracking-widest text-background/50 mb-4">Solution</div>
+              <h3 className="text-xl font-bold mb-4">Edmision Career Discovery</h3>
+              <p className="text-background/80 leading-relaxed">
+                Edmision Career Discovery platform is a revolutionary approach to career discovery, leveraging the latest advancements in AI. This innovative solution is designed to address the growing stress among students related to academic and career choices, ultimately reducing dropout rates and enhancing mental health.
+              </p>
+              <p className="text-background/80 leading-relaxed mt-4">
+                By leveraging AI, we can identify the right career paths that are not only fulfilling for the students but also in demand in the job market.
+              </p>
+            </motion.div>
           </div>
         </section>
 
