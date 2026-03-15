@@ -163,9 +163,7 @@ export default function Home() {
             >
               <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Impact</div>
               <h3 className="text-xl font-bold mb-4">The True Cost of Misalignment</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Valuable resources, particularly human capital, are wasted when students do not make informed decisions regarding their education and career paths. This misalignment not only affects students' mental health and academic performance but also has broader implications for society and the economy.
-              </p>
+              <p className="text-muted-foreground leading-relaxed">When students choose the wrong path, the damage goes far beyond a single wasted year. Dropout rates climb. Mental health deteriorates. Families absorb enormous financial strain. And society loses the talent it can least afford to waste.</p>
               <p className="text-muted-foreground leading-relaxed mt-4">
                 The cost of dropouts, both financial and emotional, underscores the urgent need for a more effective approach to career counselling.
               </p>
