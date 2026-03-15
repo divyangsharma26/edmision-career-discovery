@@ -72,8 +72,7 @@ export default function Home() {
               variants={fadeUp}
               className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 text-balance leading-relaxed"
             >
-              A structured 4 hours programme to discover your future career path
-              for professional success and fulfilment.
+              A structured 4 hours programme to discover your career for professional success and fulfillment
             </motion.p>
 
             <motion.div
