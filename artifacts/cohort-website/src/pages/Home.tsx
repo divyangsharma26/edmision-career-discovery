@@ -179,9 +179,7 @@ export default function Home() {
               <p className="text-background/80 leading-relaxed">
                 Edmision Career Discovery platform is a revolutionary approach to career discovery, leveraging the latest advancements in AI. This innovative solution is designed to address the growing stress among students related to academic and career choices, ultimately reducing dropout rates and enhancing mental health.
               </p>
-              <p className="text-background/80 leading-relaxed mt-4">
-                By leveraging AI, we can identify the right career paths that are not only fulfilling for the students but also in demand in the job market.
-              </p>
+              <p className="text-background/80 leading-relaxed mt-4">We identify the right career paths for students that they choose with confidence and are great for their mental well-being</p>
             </motion.div>
           </div>
         </section>
