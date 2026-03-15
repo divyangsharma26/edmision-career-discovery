@@ -203,94 +203,36 @@ export default function Home() {
               <p className="text-lg text-muted-foreground">4 hours for structured program to unlock your future</p>
             </motion.div>
 
-            <div className="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-border before:to-transparent">
-              {[
-                {
-                  week: 1,
-                  title: "Self-Discovery & AI Foundations",
-                  topics: [
-                    "Introduction to LLMs for Careers",
-                    "Auditing your skills & values",
-                    "Generating initial career hypotheses",
-                  ],
-                },
-                {
-                  week: 2,
-                  title: "Career Path Mapping with AI",
-                  topics: [
-                    "Market gap analysis",
-                    "Evaluating career hypotheses",
-                    "Defining your North Star",
-                  ],
-                },
-                {
-                  week: 3,
-                  title: "Personal Branding & Digital Presence",
-                  topics: [
-                    "Rewriting your narrative",
-                    "LinkedIn optimisation strategies",
-                    "Portfolio generation techniques",
-                  ],
-                },
-                {
-                  week: 4,
-                  title: "Network Strategy & Outreach",
-                  topics: [
-                    "Finding hidden opportunities",
-                    "Drafting high-converting cold emails",
-                    "Automating relationship tracking",
-                  ],
-                },
-                {
-                  week: 5,
-                  title: "Interview Prep & Story Crafting",
-                  topics: [
-                    "Building a STAR story database",
-                    "Audio/Video AI mock interviews",
-                    "Handling curveball questions",
-                  ],
-                },
-                {
-                  week: 6,
-                  title: "Offers, Negotiation & What's Next",
-                  topics: [
-                    "Evaluating compensation packages",
-                    "Scripting negotiation conversations",
-                    "Your first 90 days plan",
-                  ],
-                },
-              ].map((week, i) => (
-                <motion.div
-                  key={i}
-                  initial={{ opacity: 0, x: i % 2 === 0 ? -20 : 20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  transition={{ duration: 0.5 }}
-                  className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active"
-                >
-                  <div className="flex items-center justify-center w-10 h-10 rounded-full border-4 border-muted/50 bg-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 text-sm font-bold">
-                    {week.week}
-                  </div>
-                  <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-white border border-border shadow-sm group-hover:shadow-md transition-shadow">
-                    <div className="text-sm font-bold text-muted-foreground uppercase tracking-wider mb-2">
-                      Week {week.week}
-                    </div>
-                    <h3 className="text-xl font-bold mb-4">{week.title}</h3>
-                    <ul className="space-y-2">
-                      {week.topics.map((topic, j) => (
-                        <li
-                          key={j}
-                          className="flex items-start gap-2 text-muted-foreground text-sm"
-                        >
-                          <CheckCircle2 className="w-4 h-4 text-foreground/40 shrink-0 mt-0.5" />
-                          <span>{topic}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="bg-white rounded-2xl border border-border p-8 md:p-10"
+            >
+              <p className="text-muted-foreground leading-relaxed mb-8">
+                Edmision Career Discovery Platform for career discovery leverages industry experience and university data to help students succeed in life.
+              </p>
+              <ul className="space-y-4">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-foreground/50 shrink-0 mt-0.5" />
+                  <span className="text-foreground leading-relaxed">Career discovery using the <span className="font-semibold">'Ikigai'</span> framework — a Japanese concept for professional success and wellbeing</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-foreground/50 shrink-0 mt-0.5" />
+                  <span className="text-foreground leading-relaxed">Evaluation of students' academic &amp; personality profile</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-foreground/50 shrink-0 mt-0.5" />
+                  <span className="text-foreground leading-relaxed">Report with recommendation for top three career options</span>
+                </li>
+              </ul>
+              <div className="mt-8 pt-6 border-t border-border">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  <span className="font-semibold text-foreground">Note:</span> Students have to commit 4 hours during the weekend to get the best results of the career discovery journey.
+                </p>
+              </div>
+            </motion.div>
           </div>
         </section>
 
