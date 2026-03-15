@@ -150,9 +150,7 @@ export default function Home() {
             >
               <div className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-4">Problem</div>
               <h3 className="text-xl font-bold mb-4">The Wrong Path</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Mental health issues, particularly stress related to work and academics, are on the rise among students across the world. This stress is exacerbated when students pursue degrees and careers they do not truly enjoy, leading to increased suicide rates and significant costs associated with dropping out of college or university.
-              </p>
+              <p className="text-muted-foreground leading-relaxed">Every year, millions of students enroll in degrees they don't want, in careers they'll never love — not because they aren't capable, but because no one helped them choose right.</p>
               <p className="text-muted-foreground leading-relaxed mt-4">The traditional model of education and career counselling is being challenged as it fails to adequately support students in making informed choices about their futures. On average, 54% of students considered leaving college cited emotional stress as the primary reason in the US, 52% of UK students feel extremely stressed by their degree studies, and 65% of Indian students wish they had chosen a different degree or course. This highlights a substantial gap in effective career counselling.</p>
             </motion.div>
 
