@@ -210,9 +210,6 @@ export default function Home() {
               transition={{ duration: 0.5 }}
               className="bg-white rounded-2xl border border-border p-8 md:p-10"
             >
-              <p className="text-muted-foreground leading-relaxed mb-8">
-                Edmision Career Discovery Platform for career discovery leverages industry experience and university data to help students succeed in life.
-              </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-foreground/50 shrink-0 mt-0.5" />
