@@ -36,7 +36,6 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden">
       <Navbar />
-
       <main>
         {/* HERO SECTION */}
         <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col items-center text-center">
@@ -67,9 +66,7 @@ export default function Home() {
             <motion.h1
               variants={fadeUp}
               className="text-5xl md:text-7xl font-bold tracking-tight text-balance mb-8"
-            >
-              Discover Your Next Career
-            </motion.h1>
+            >Discover Your Career</motion.h1>
 
             <motion.p
               variants={fadeUp}
@@ -624,7 +621,6 @@ export default function Home() {
           </motion.div>
         </section>
       </main>
-
       <Footer />
     </div>
   );
