@@ -302,9 +302,7 @@ export default function Home() {
                   Meet Your Instructor
                 </div>
                 <h2 className="text-4xl md:text-5xl font-bold mb-2">Divyang Sharma</h2>
-                <p className="text-xl text-background/80 mb-6">
-                  Career Coach & AI Educator
-                </p>
+                <p className="text-xl text-background/80 mb-6">Founder and Principal Advisor</p>
 
                 <p className="text-lg text-background/70 leading-relaxed mb-8">
                   Alex has helped 500+ professionals navigate career transitions
