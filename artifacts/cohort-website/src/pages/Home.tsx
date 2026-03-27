@@ -304,8 +304,15 @@ export default function Home() {
                 <h2 className="text-4xl md:text-5xl font-bold mb-2">Divyang Sharma</h2>
                 <p className="text-xl text-background/80 mb-6">Founder and Principal Advisor</p>
 
-                <p className="text-lg text-background/70 leading-relaxed mb-8 text-left">Divyang has helped 100+ professionals navigate career transitions and helped 250+ students discover the right career path and empower them to find the purpose of life 
-                * Warwick Exec MBA | MTech, IIT Bombay * Technology Leader, Dreamer and Mentor * 18+ years experience in Product Management, Management Consulting, Startups, AI & Data Strategy * Previously worked at Conde Nast, Accenture UK and various startups in UK * Lives in London, United Kingdom * Specialities are Career Counselling, MBA Admission, Bachelors Admission</p>
+                <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">
+                  Divyang has helped 100+ professionals navigate career transitions and helped 250+ students discover the right career path and empower them to find the purpose of life.
+                </p>
+                <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">
+                  With over 20 years of experience spanning Product Management, AI &amp; Data Strategy, Management Consulting, and high-growth startups in London, Divyang brings rare real-world depth to career guidance. He has worked with global organisations including Condé Nast and Accenture, and has built and scaled products across the UK's most dynamic startup ecosystems.
+                </p>
+                <p className="text-lg text-background/70 leading-relaxed mb-8 text-left">
+                  Holding a Warwick Executive MBA and an MTech from IIT Bombay, Divyang sits at the rare intersection of academic excellence and industry experience.
+                </p>
 
                 <div className="grid grid-cols-2 gap-6 pb-8 border-b border-white/10">
                   <div>
