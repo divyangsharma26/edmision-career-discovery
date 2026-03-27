@@ -322,7 +322,7 @@ export default function Home() {
                     </div>
                   </div>
                   <div>
-                    <div className="text-3xl font-bold mb-1">500+</div>
+                    <div className="text-3xl font-bold mb-1">350+</div>
                     <div className="text-sm text-background/60">
                       Careers Transformed
                     </div>
