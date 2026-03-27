@@ -288,7 +288,7 @@ export default function Home() {
               <div className="w-full md:w-1/2 relative">
                 <div className="aspect-square rounded-2xl overflow-hidden bg-white/10">
                   <img
-                    src={`${import.meta.env.BASE_URL}images/Accenture_WR-25.jpg`}
+                    src={`${import.meta.env.BASE_URL}images/Accenture-25.jpg`}
                     alt="Divyang Sharma"
                     className="w-full h-full object-cover"
                   />
