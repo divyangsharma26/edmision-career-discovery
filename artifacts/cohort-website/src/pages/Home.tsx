@@ -301,9 +301,7 @@ export default function Home() {
                 <div className="text-sm font-bold tracking-widest text-background/60 uppercase mb-3">
                   Meet Your Instructor
                 </div>
-                <h2 className="text-4xl md:text-5xl font-bold mb-2">
-                  Alex Rivera
-                </h2>
+                <h2 className="text-4xl md:text-5xl font-bold mb-2">Divyang Sharma</h2>
                 <p className="text-xl text-background/80 mb-6">
                   Career Coach & AI Educator
                 </p>
