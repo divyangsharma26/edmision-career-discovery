@@ -304,12 +304,15 @@ export default function Home() {
                 <h2 className="text-4xl md:text-5xl font-bold mb-2">Divyang Sharma</h2>
                 <p className="text-xl text-background/80 mb-6">Founder and Principal Advisor</p>
 
-                <p className="text-lg text-background/70 leading-relaxed mb-8">
-                  Alex has helped 500+ professionals navigate career transitions
-                  over 8 years. Formerly at Google and LinkedIn, Alex combines
-                  deep industry expertise with the latest AI tools to deliver
-                  transformative career coaching that actually gets results.
-                </p>
+                <p className="text-lg text-background/70 leading-relaxed mb-8">Divyang has helped 100+ professionals navigate career transitions and helped 250+ students discover the right career path and empower them to find the purpose of life
+
+                * Warwick Exec MBA | MTech, IIT Bombay
+                * Technology Leader, Dreamer and Mentor
+                * 18+ years experience in Product Management, Management Consulting, Startups, AI & Data Strategy
+                * Previously worked at Conde Nast, Accenture UK and various startups in UK
+                * Lives in London, United Kingdom
+                * Specialities are Career Counselling, MBA Admission, Bachelors Admission
+</p>
 
                 <div className="grid grid-cols-2 gap-6 pb-8 border-b border-white/10">
                   <div>
