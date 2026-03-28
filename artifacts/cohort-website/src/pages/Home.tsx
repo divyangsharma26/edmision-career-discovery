@@ -246,10 +246,7 @@ export default function Home() {
                 <span className="text-2xl">🔋</span>
               </div>
               <h3 className="font-bold mb-3 text-[18px]">The Undecided Student (Age 14–16)</h3>
-              <p className="text-muted-foreground">
-                5+ years in one field, feeling stuck, and ready for a meaningful
-                change without starting from scratch.
-              </p>
+              <p className="text-muted-foreground">Feeling the pressure to choose subjects from every direction. You want a choice that actually reflects who you are, not just what your parents or teachers expect.</p>
             </div>
             <div className="p-8 rounded-2xl bg-white border border-border flex flex-col items-center text-center">
               <div className="w-16 h-16 bg-muted rounded-full flex items-center justify-center mb-6">
