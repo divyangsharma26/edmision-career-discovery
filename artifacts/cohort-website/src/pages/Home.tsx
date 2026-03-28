@@ -253,10 +253,7 @@ export default function Home() {
                 <span className="text-2xl">🤔</span>
               </div>
               <h3 className="font-bold mb-3 text-[18px]">The University Aspirant (Age 16–18)</h3>
-              <p className="text-muted-foreground">
-                Thinking about pivoting but paralyzed by choice and unsure where
-                to begin the exploration process.
-              </p>
+              <p className="text-muted-foreground">Dreaming of a top university but overwhelmed by subject combinations, entrance requirements, and the fear of picking the wrong degree. You need a clear path, not more confusion.</p>
             </div>
             <div className="p-8 rounded-2xl bg-primary text-primary-foreground flex flex-col items-center text-center">
               <div className="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mb-6">
