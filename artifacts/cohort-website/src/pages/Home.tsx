@@ -259,9 +259,7 @@ export default function Home() {
               <div className="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mb-6">
                 <span className="text-2xl">🚀</span>
               </div>
-              <h3 className="text-xl font-bold mb-3">
-                The Ambitious Upskiller
-              </h3>
+              <h3 className="font-bold mb-3 text-[18px]">The Passionate but Lost</h3>
               <p className="text-primary-foreground/80">
                 Wants to future-proof their career by mastering AI literacy and
                 applying it to their professional growth.
