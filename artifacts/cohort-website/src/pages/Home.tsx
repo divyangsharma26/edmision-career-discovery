@@ -237,9 +237,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-5xl font-bold mb-4">
               Who Is This For?
             </h2>
-            <p className="text-lg text-muted-foreground">
-              Designed for mid-career professionals ready to level up.
-            </p>
+            <p className="text-lg text-muted-foreground">Built for students who are ready to choose their future, before the wrong choice chooses them.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
