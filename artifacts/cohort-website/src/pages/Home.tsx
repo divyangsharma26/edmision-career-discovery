@@ -252,7 +252,7 @@ export default function Home() {
               <div className="w-16 h-16 bg-muted rounded-full flex items-center justify-center mb-6">
                 <span className="text-2xl">🤔</span>
               </div>
-              <h3 className="text-xl font-bold mb-3">Unable to decide </h3>
+              <h3 className="font-bold mb-3 text-[18px]">The University Aspirant (Age 16–18)</h3>
               <p className="text-muted-foreground">
                 Thinking about pivoting but paralyzed by choice and unsure where
                 to begin the exploration process.
