@@ -328,9 +328,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-5xl font-bold mb-4">
               Don't Just Take Our Word For It
             </h2>
-            <p className="text-lg text-muted-foreground">
-              Join a community of professionals who have successfully pivoted.
-            </p>
+            <p className="text-lg text-muted-foreground">Join a community of students who have find the right career path for the success and fulfilment</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
