@@ -436,9 +436,7 @@ export default function Home() {
 
               <div className="border-t border-border pt-8 text-center relative z-10">
                 <div className="flex flex-col items-center justify-center mb-6">
-                  <div className="text-5xl font-bold tracking-tight mb-2">
-                    £797
-                  </div>
+                  <div className="text-5xl font-bold tracking-tight mb-2">$149</div>
                   <div className="text-sm font-medium px-3 py-1 rounded-full bg-green-100 text-green-800">
                     Early Bird ends March 31 (Regular £997)
                   </div>
