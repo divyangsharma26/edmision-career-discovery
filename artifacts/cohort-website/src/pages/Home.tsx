@@ -450,16 +450,8 @@ export default function Home() {
           <div className="space-y-4">
             {[
               {
-                q: "Do I need prior AI experience?",
-                a: "No. We start from scratch and build up your skills progressively. You just need an open mind and a willingness to learn.",
-              },
-              {
                 q: "How much time should I set aside each week?",
                 a: "Approximately 4–6 hours per week. This includes the 2 hours of live sessions and 2-4 hours of self-paced exercises and assignments.",
-              },
-              {
-                q: "Is there a payment plan available?",
-                a: "Yes. We offer a flexible 3-instalment option at checkout to make the programme more accessible.",
               },
               {
                 q: "What happens if I miss a live session?",
