@@ -335,7 +335,7 @@ export default function Home() {
               {
                 text: "The Ikigai framework blew my mind. I always thought I had to choose between doing something I love and something that pays well. Edmision showed me I don't have to.",
                 author: "Rohan P., Age 17",
-                role: "Year 12, Birmingham",
+                role: "Year 12, Delhi",
               },
               {
                 text: "My parents were pushing me towards medicine, but after the career report I could finally show them — with data — why engineering suits me so much better.",
