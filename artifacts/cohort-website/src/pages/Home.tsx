@@ -404,20 +404,6 @@ export default function Home() {
 
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center shrink-0">
-                    <PlayCircle className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-lg">
-                      6 Weeks · 12 Live Sessions
-                    </h4>
-                    <p className="text-muted-foreground">
-                      Interactive workshops, hot seats, and recorded playbacks.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-full bg-muted flex items-center justify-center shrink-0">
                     <Users className="w-5 h-5" />
                   </div>
                   <div>
