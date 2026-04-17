@@ -463,7 +463,7 @@ export default function Home() {
               },
               {
                 q: "What happens if I miss a live session?",
-                a: "All live sessions are recorded and uploaded to the student portal within 24 hours. You'll never fall behind.",
+                a: "If you're unable to attend your booked cohort, simply enrol in the next available session or any future cohort.",
               },
               {
                 q: "Is there a refund policy?",
