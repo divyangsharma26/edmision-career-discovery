@@ -479,10 +479,7 @@ export default function Home() {
             <h2 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">
               Ready to Find Your Path?
             </h2>
-            <p className="text-xl text-background/80 mb-10 max-w-2xl mx-auto">
-              Join 200+ professionals who've transformed their careers using AI.
-              Stop guessing and start designing your future.
-            </p>
+            <p className="text-xl text-background/80 mb-10 max-w-2xl mx-auto">Join 200+ students who've discovered their careers using our AI driven framework. Stop guessing and unlock your future.</p>
             <WaitlistButton variant="secondary" className="text-lg py-4 px-10">
               Join the Waitlist Now
             </WaitlistButton>
