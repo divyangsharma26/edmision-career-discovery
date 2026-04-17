@@ -397,9 +397,7 @@ export default function Home() {
                     <Calendar className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-lg">
-                      Next Cohort Starts April 14, 2026
-                    </h4>
+                    <h4 className="font-bold text-lg">Next Cohort Starts May 02-03, 2026</h4>
                     <p className="text-muted-foreground">Live online sessions every Saturday & Sunday, 1400-1600 GMT</p>
                   </div>
                 </div>
