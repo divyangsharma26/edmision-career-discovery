@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
             <Compass className="w-6 h-6 text-primary" />
-            <span className="font-semibold text-lg">FindYourPath AI</span>
+            <span className="font-semibold text-lg">Edmision Career Discovery</span>
           </div>
           
           <div className="flex gap-6">
