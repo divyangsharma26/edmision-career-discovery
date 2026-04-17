@@ -402,9 +402,7 @@ export default function Home() {
                     <h4 className="font-bold text-lg">
                       Next Cohort Starts April 14, 2026
                     </h4>
-                    <p className="text-muted-foreground">
-                      Live online sessions every Tuesday & Thursday, 6–8 PM GMT
-                    </p>
+                    <p className="text-muted-foreground">Live online sessions every Saturday & Sunday, 1400-1600 GMT</p>
                   </div>
                 </div>
 
