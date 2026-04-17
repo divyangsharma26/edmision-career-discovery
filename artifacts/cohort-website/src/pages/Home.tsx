@@ -293,9 +293,7 @@ export default function Home() {
                 <h2 className="text-4xl md:text-5xl font-bold mb-2">Divyang Sharma</h2>
                 <p className="text-xl text-background/80 mb-6">Founder and Principal Advisor</p>
 
-                <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">
-                  Divyang has helped 100+ professionals navigate career transitions and helped 250+ students discover the right career path and empower them to find the purpose of life.
-                </p>
+                <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">Divyang has empowered more than 100 professionals to successfully navigate complex career transitions and guided over 250 students in identifying their ideal career paths. His mentorship goes beyond traditional coaching, focusing on aligning professional trajectories with a clear sense of purpose and long-term fulfillment.</p>
                 <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">
                   With over 20 years of experience spanning Product Management, AI &amp; Data Strategy, Management Consulting, and high-growth startups in London, Divyang brings rare real-world depth to career guidance. He has worked with global organisations including Condé Nast and Accenture, and has built and scaled products across the UK's most dynamic startup ecosystems.
                 </p>
