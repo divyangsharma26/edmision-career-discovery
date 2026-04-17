@@ -340,7 +340,7 @@ export default function Home() {
               {
                 text: "My parents were pushing me towards medicine, but after the career report I could finally show them — with data — why engineering suits me so much better.",
                 author: "Emily T., Age 15",
-                role: "Year 10, Manchester",
+                role: "Year 16, Manchester",
               },
             ].map((testimonial, i) => (
               <motion.div
