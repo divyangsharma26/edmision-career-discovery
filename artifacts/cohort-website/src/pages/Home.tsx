@@ -328,19 +328,19 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                text: "Before this programme I had no idea what I wanted to do after school. Now I have a clear plan and I actually feel excited about my future.",
-                author: "Aisha R., Age 16",
-                role: "London",
+                text: "I was completely lost choosing between Science and Commerce. Everyone had an opinion but no one actually listened to me. Edmision's career discovery framework helped me understand my own strengths for the first time. I now know exactly what I want to study — and why. That clarity is priceless.",
+                author: "Aanya S., 17",
+                role: "A-Level Student, London | Targeting LSE Economics",
               },
               {
-                text: "The Ikigai framework blew my mind. I always thought I had to choose between doing something I love and something that pays well. Edmision showed me I don't have to.",
-                author: "Rohan P., Age 17",
-                role: "Delhi",
+                text: "I thought I had to become an engineer because everyone in my family did. The Edmision process showed me I'm wired for design and creative strategy. I've applied to three universities with a personal statement I'm actually proud of. For the first time, my future feels like mine.",
+                author: "Rohan M., 18",
+                role: "Grade 12, Mumbai | Applying to universities in the UK & US",
               },
               {
-                text: "My parents were pushing me towards medicine, but after the career report I could finally show them — with data — why engineering suits me so much better.",
-                author: "Emily T., Age 15",
-                role: "Manchester",
+                text: "I used to panic every time someone asked 'what do you want to be?' Now I have an answer — and a plan. The framework didn't just tell me what career to pick, it helped me understand my purpose. That's something no school counsellor ever came close to doing.",
+                author: "Emily T., 16",
+                role: "High School Junior, New York | Exploring Pre-Law & Psychology",
               },
             ].map((testimonial, i) => (
               <motion.div
