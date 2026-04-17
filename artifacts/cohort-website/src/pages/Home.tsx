@@ -294,9 +294,7 @@ export default function Home() {
                 <p className="text-xl text-background/80 mb-6">Founder and Principal Advisor</p>
 
                 <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">Divyang has empowered more than 100 professionals to successfully navigate complex career transitions and guided over 250 students in identifying their ideal career paths. His mentorship goes beyond traditional coaching, focusing on aligning professional trajectories with a clear sense of purpose and long-term fulfillment.</p>
-                <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">
-                  With over 20 years of experience spanning Product Management, AI &amp; Data Strategy, Management Consulting, and high-growth startups in London, Divyang brings rare real-world depth to career guidance. He has worked with global organisations including Condé Nast and Accenture, and has built and scaled products across the UK's most dynamic startup ecosystems.
-                </p>
+                <p className="text-lg text-background/70 leading-relaxed mb-4 text-left">With over 20 years of leadership experience across Product Management, AI & Data Strategy, and Management Consulting, Divyang offers a depth of real-world expertise that is rare in the career guidance space. His career spans high-growth London startups and world-renowned organizations such as Accenture and Condé Nast, where he built and scaled products within the UK’s most dynamic innovation ecosystems.</p>
                 <p className="text-lg text-background/70 leading-relaxed mb-8 text-left">
                   Holding a Warwick Executive MBA and an MTech from IIT Bombay, Divyang sits at the rare intersection of academic excellence and industry experience.
                 </p>
