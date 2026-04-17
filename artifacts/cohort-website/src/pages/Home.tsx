@@ -451,7 +451,7 @@ export default function Home() {
             {[
               {
                 q: "How much time should I set aside across the cohort weekend?",
-                a: "Approximately 4–6 hours per week. This includes the 2 hours of live sessions and 2-4 hours of self-paced exercises and assignments.",
+                a: "Expect to invest approximately 4–6 hours across the weekend and walk away with a career roadmap built just for you. That's less time than a Netflix binge and infinitely more valuable for your future.",
               },
               {
                 q: "What happens if I miss a live session?",
