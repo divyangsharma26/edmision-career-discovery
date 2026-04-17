@@ -328,19 +328,19 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                text: "I went from being stuck in consulting for 7 years to landing my dream product role in just 3 months after the cohort.",
-                author: "Sarah M.",
-                role: "Product Manager at Spotify",
+                text: "Before this programme I had no idea what I wanted to do after school. Now I have a clear plan and I actually feel excited about my future.",
+                author: "Aisha R., Age 16",
+                role: "Year 11, London",
               },
               {
-                text: "The AI tools Alex introduced completely changed how I approach my job search. I had 4 offers in 6 weeks. Unreal ROI.",
-                author: "James T.",
-                role: "Senior Engineer at Stripe",
+                text: "The Ikigai framework blew my mind. I always thought I had to choose between doing something I love and something that pays well. Edmision showed me I don't have to.",
+                author: "Rohan P., Age 17",
+                role: "Year 12, Birmingham",
               },
               {
-                text: "This cohort gave me the clarity and confidence I needed. The curriculum is structured, practical, and genuinely life-changing.",
-                author: "Priya K.",
-                role: "UX Lead at Figma",
+                text: "My parents were pushing me towards medicine, but after the career report I could finally show them — with data — why engineering suits me so much better.",
+                author: "Emily T., Age 15",
+                role: "Year 10, Manchester",
               },
             ].map((testimonial, i) => (
               <motion.div
