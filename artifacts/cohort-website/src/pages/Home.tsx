@@ -388,9 +388,7 @@ export default function Home() {
                 <h2 className="text-3xl md:text-4xl font-bold mb-4">
                   Programme Details
                 </h2>
-                <p className="text-muted-foreground">
-                  Everything you need to transform your career in 6 weeks.
-                </p>
+                <p className="text-muted-foreground">Everything you need to transform your career</p>
               </div>
 
               <div className="space-y-6 mb-10 relative z-10">
