@@ -330,7 +330,7 @@ export default function Home() {
               {
                 text: "Before this programme I had no idea what I wanted to do after school. Now I have a clear plan and I actually feel excited about my future.",
                 author: "Aisha R., Age 16",
-                role: "Year 11, London",
+                role: "Year 12, London",
               },
               {
                 text: "The Ikigai framework blew my mind. I always thought I had to choose between doing something I love and something that pays well. Edmision showed me I don't have to.",
