@@ -467,7 +467,7 @@ export default function Home() {
               },
               {
                 q: "Is there a refund policy?",
-                a: "Yes. We offer a no-questions-asked full refund within the first 7 days of the cohort start date if you decide it's not for you.",
+                a: "Yes. Cancel by writing to support@edmision.com before the 7-day window, and you'll receive 100% of your payment back — no forms, no back-and-forth, no hassle.",
               },
             ].map((faq, i) => (
               <FAQItem key={i} question={faq.q} answer={faq.a} />
