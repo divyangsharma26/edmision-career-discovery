@@ -450,7 +450,7 @@ export default function Home() {
           <div className="space-y-4">
             {[
               {
-                q: "How much time should I set aside each week?",
+                q: "How much time should I set aside across the cohort weekend?",
                 a: "Approximately 4–6 hours per week. This includes the 2 hours of live sessions and 2-4 hours of self-paced exercises and assignments.",
               },
               {
