@@ -22,7 +22,7 @@ export function Footer() {
           <p className="text-sm text-muted-foreground">© 2026 Intellev @ECS Limited. All rights reserved.</p>
           <div className="flex gap-4 text-sm text-muted-foreground">
             <a href="#" className="hover:text-foreground transition-colors">T&C</a>
-            <a href="#" className="hover:text-foreground transition-colors">Privacy</a>
+            <a href="#" className="hover:text-foreground transition-colors">Legal Policies</a>
           </div>
         </div>
       </div>
