@@ -22,7 +22,8 @@ export function Navbar() {
           <img
             src={`${import.meta.env.BASE_URL}images/intellev-logo.png`}
             alt="Intellev"
-            className="h-10 w-auto"
+            className="w-auto"
+            style={{ height: "clamp(24px, 4vw, 36px)" }}
           />
         </div>
         
