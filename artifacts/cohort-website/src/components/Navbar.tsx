@@ -22,7 +22,7 @@ export function Navbar() {
           <img
             src={`${import.meta.env.BASE_URL}images/intellev-logo.png`}
             alt="Intellev"
-            className="h-8 w-auto"
+            className="h-10 w-auto"
           />
         </div>
         
