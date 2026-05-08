@@ -19,7 +19,7 @@ export function Footer() {
         </div>
         
         <div className="mt-12 pt-8 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-muted-foreground">© 2026 Edmision. All rights reserved.</p>
+          <p className="text-sm text-muted-foreground">© 2026 Intellev @ECS Limited. All rights reserved.</p>
           <div className="flex gap-4 text-sm text-muted-foreground">
             <a href="#" className="hover:text-foreground transition-colors">Terms</a>
             <a href="#" className="hover:text-foreground transition-colors">Privacy</a>
