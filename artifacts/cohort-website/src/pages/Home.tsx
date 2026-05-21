@@ -173,7 +173,7 @@ export default function Home() {
               className="p-8 rounded-2xl bg-foreground text-background border border-border"
             >
               <div className="text-xs font-bold uppercase tracking-widest text-background/50 mb-4">Solution</div>
-              <h3 className="text-xl font-bold mb-4">Edmision Career Discovery</h3>
+              <h3 className="text-xl font-bold mb-4">Intellev Career Discovery</h3>
               <p className="text-background/80 leading-relaxed">
                 Edmision Career Discovery platform is a revolutionary approach to career discovery, leveraging the latest advancements in AI. This innovative solution is designed to address the growing stress among students related to academic and career choices, ultimately reducing dropout rates and enhancing mental health.
               </p>
