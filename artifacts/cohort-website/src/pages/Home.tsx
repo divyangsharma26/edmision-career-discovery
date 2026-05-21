@@ -66,7 +66,7 @@ export default function Home() {
             <motion.h1
               variants={fadeUp}
               className="text-5xl md:text-7xl font-bold tracking-tight text-balance mb-8"
-            >Discover Your Career</motion.h1>
+            >Discover Your Career Path</motion.h1>
 
             <motion.p
               variants={fadeUp}
