@@ -12,7 +12,7 @@ export function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="flex items-center gap-2">
               <Compass className="w-6 h-6 text-primary" />
-              <span className="font-semibold text-lg">Edmision Career Discovery</span>
+              <span className="font-semibold text-lg">Intellev Career Discovery</span>
             </div>
             
             <div className="flex gap-6">
@@ -41,7 +41,6 @@ export function Footer() {
           </div>
         </div>
       </footer>
-
       {showTC && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4"
@@ -70,7 +69,6 @@ export function Footer() {
           </div>
         </div>
       )}
-
       {showLegal && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4"
