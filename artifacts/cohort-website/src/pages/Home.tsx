@@ -71,7 +71,7 @@ export default function Home() {
             <motion.p
               variants={fadeUp}
               className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 text-balance leading-relaxed"
-            >Stop Guessing. Start discovering. Explore Intellev Career Discovery today and find the path for professional success and fulfilment</motion.p>
+            >Stop Guessing. Start discovering. Explore Intellev's Career Discovery today and find the path for professional success and fulfilment</motion.p>
 
             <motion.div
               variants={fadeUp}
