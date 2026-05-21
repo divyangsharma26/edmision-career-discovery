@@ -135,7 +135,7 @@ export default function Home() {
             <h2 className="text-3xl md:text-5xl font-bold mb-4">
               Master Your Career Pivot
             </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">Edmision uses AI and Human touch to match students with careers they'll actually love — before the wrong choice becomes a crisis.</p>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">Intellev uses AI and Human touch to match students with careers they'll actually love — before the wrong choice becomes a crisis.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
